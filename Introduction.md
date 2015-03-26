@@ -48,11 +48,4 @@
 
 ##Import Encrypted Data
 
-![Import Encrypted Data](https://cloud.githubusercontent.com/assets/1621293/6754543/39101624-cf58-11e4-8f6b-f2a6678aed50.png)
-
-1. Encrypted text, click to show passphrase menu for decrypting data
-2. Passphrase field, input passphrase for decrypting data
-3. Confirm passphrase field, confirm passphrase
-4. OK button, try to decrypt data with the passphrase and encrypt all data with this passphrase, then return home
-
-P.S. If your data is encrypted with a couple of passphrase, input passphrase and click OK button one by one, you may see a message says some accounts and passphrase do not match, it is normal, all data will be encrypted with the last passphrase you input.
+If your data is encrypted with a couple of passphrase, input passphrase and click OK button one by one, you may see a message says some accounts and passphrase do not match, it is normal.
