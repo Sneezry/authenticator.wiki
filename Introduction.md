@@ -27,6 +27,14 @@
 2. Input secret, add account by inputing account and secret manually
 3. Close button, close add account menu and return to edit account view
 
+##Share Account with another authenticator app
+
+You may want to generate your authentication codes for your account with other authenticator apps.  For example if you don't have access to this **authenticator** chrome extension, but you do have your phone you may want to be able to get authentication codes for your account via the Google's Authenticator app installed on your phone.
+
+1. Access QR code for the account by hovering cursor over top right of account to see QR button
+2. Click QR code button
+3. Scan QR code in an alternate authenticator app such as `Google Authenticator` on your phone
+
 ##Settings
 
 ![Settings](https://cloud.githubusercontent.com/assets/1621293/6754134/afcc6824-cf55-11e4-8331-5b1bbbbc0118.png)
